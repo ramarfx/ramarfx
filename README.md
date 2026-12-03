@@ -12,9 +12,9 @@
 <br>
 
 <!-- <img src="./assets/teto-techstack.jpg" alt="Tech Stack"> -->
+
+
 <br><br>
-
-
 
 <img src="./assets/teto-project.jpg" alt="Projects">
 
