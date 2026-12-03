@@ -11,7 +11,25 @@
 
 <br>
 
-<img src="./assets/teto-techstack.jpg" alt="Tech Stack">
+<!-- <img src="./assets/teto-techstack.jpg" alt="Tech Stack"> -->
+<br><br>
+
+
+
+<img src="./assets/teto-project.jpg" alt="Projects">
+
+- 📘 [***ramarfx/e-mading***](https://github.com/ramarfx/e-mading) <br/>
+  a web application created in the context of the LigaSMK x WPU competition with the theme of online announcements such as wall magazines
+- 📙 [***ramarfx/inditech***](https://indi.tech) <br/>
+  Indi.tech - 3D landing page created using THREE.js for industrial class activities from PT. Indi Technology
+- 📙 [***ramarfx/username-roasting***](https://username-roasting.vercel.app) <br/>
+  My first project integrating AI in website using Gemini as the model also React and TypeScript the technologies
+
+<!-- <img src="./assets/teto-activity.jpg" alt="GitHub Activity"> -->
+
+<!-- <p align="center">
+  <img src="https://streak-stats.demolab.com?user=ramarfx&theme=dark&background=0D1117&fire=FF3B5C&ring=FF3B5C&currStreakLabel=FF3B5C" alt="GitHub streak stats for ramarfx" />
+</p> -->
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -48,24 +66,6 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" alt="Adobe Illustrator" />
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
-</p>
-
-<img src="./assets/teto-project.jpg" alt="Projects">
-
-- 📘 [***ramarfx/e-mading***](https://github.com/ramarfx/e-mading) <br/>
-  a web application created in the context of the LigaSMK x WPU competition with the theme of online announcements such as wall magazines
-- 📙 [***ramarfx/inditech***](https://indi.tech) <br/>
-  Indi.tech - 3D landing page created using THREE.js for industrial class activities from PT. Indi Technology
-- 📙 [***ramarfx/username-roasting***](https://username-roasting.vercel.app) <br/>
-  My first project integrating AI in website using Gemini as the model also React and TypeScript the technologies
-
-<img src="./assets/teto-activity.jpg" alt="GitHub Activity">
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ramarfx&theme=dark&background=0D1117&fire=FF3B5C&ring=FF3B5C&currStreakLabel=FF3B5C" alt="GitHub streak stats for ramarfx" />
 </p>
 
 [![An image of @ramarfx's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/ramarfx)](https://holopin.io/@ramarfx)
